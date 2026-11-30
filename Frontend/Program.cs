@@ -95,4 +95,3 @@ static string ResolvePath(string path)
     string besideExe = Path.Combine(AppContext.BaseDirectory, path);
     return File.Exists(besideExe) ? besideExe : path;
 }
-Console.WriteLine("Hello, World!");
