@@ -1,0 +1,16 @@
+﻿# First 7 packages of packages.txt (to compare the heuristic with the exact search).
+# One task per line: location,action,package
+CN,Pickup,1
+M,Delivery,1
+CN,Pickup,2
+BM,Delivery,2
+CN,Pickup,3
+AO,Delivery,3
+AB,Pickup,4
+CT,Delivery,4
+AP,Pickup,5
+AD,Delivery,5
+R,Pickup,6
+AQ,Delivery,6
+BE,Pickup,7
+BN,Delivery,7
